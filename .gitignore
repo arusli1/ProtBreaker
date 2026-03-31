@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
+results/
+
+# PDB structure files (download via scripts/download_pdbs.py)
+data/*/pdb/
+data/blast_db/
+
+# Large data files
+data/surface_accessibility.json
+data/safeprotein_bench/
+data/negative_controls/
+
+# LaTeX output
+docs/*.pdf
